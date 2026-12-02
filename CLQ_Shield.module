@@ -1,11 +1,11 @@
-#!name=CLQ_Shield (更新日期:20261201)
-#!desc=国内去广告规则: 2974 ｜ 重写: 2490 ｜ 脚本: 454
+#!name=CLQ_Shield (更新日期:20261202)
+#!desc=国内去广告规则: 2977 ｜ 重写: 2490 ｜ 脚本: 454
 
 # 描述：专为中国境内环境优化的 Shadowrocket 纯去广告模块（专项强化：百度、百度地图、淘宝、天猫、支付宝、菜鸟、闲鱼、京东、喜马拉雅、番茄小说、番茄畅听、红果短剧）
 # 仓库地址: https://github.com/18661619000/Block-ads
 # 订阅地址: https://raw.githubusercontent.com/18661619000/Block-ads/main/CLQ_Shield.module
-# 更新时间: 2026-12-01 07:13:52 北京时间
-# 国内去广告规则总数: 2974
+# 更新时间: 2026-12-02 15:44:58 北京时间
+# 国内去广告规则总数: 2977
 # 国内 URL 重写总数: 2490
 # 国内去广告脚本总数: 454
 # MITM 主机名总数: 1144
@@ -997,6 +997,7 @@ DOMAIN-SUFFIX,appwall.tv2phone.cn,REJECT
 DOMAIN-SUFFIX,apsrgeo.amap.com,REJECT
 DOMAIN-SUFFIX,ar.hao123.com,REJECT
 DOMAIN-SUFFIX,ark.letv.com,REJECT
+DOMAIN-SUFFIX,arlanding.adobe.l-god.cn,REJECT
 DOMAIN-SUFFIX,as.aplus.pptv.com,REJECT
 DOMAIN-SUFFIX,as1.m.hao123.com,REJECT
 DOMAIN-SUFFIX,as1.wenku.baidu.com,REJECT
@@ -1915,6 +1916,7 @@ DOMAIN-SUFFIX,metrics.citibank.com.cn,REJECT
 DOMAIN-SUFFIX,metrics.ef.com.cn,REJECT
 DOMAIN-SUFFIX,metrics.hollisterco.cn,REJECT
 DOMAIN-SUFFIX,metrics.ilovematlab.cn,REJECT
+DOMAIN-SUFFIX,metrics.kioxia.com.cn,REJECT
 DOMAIN-SUFFIX,metrics.mathworks.cn,REJECT
 DOMAIN-SUFFIX,metrics.rolex.cn,REJECT
 DOMAIN-SUFFIX,mfan.iclick.com.cn,REJECT
@@ -2585,6 +2587,7 @@ DOMAIN-SUFFIX,trk.compair.com.cn,REJECT
 DOMAIN-SUFFIX,trk.elmorietschle.cn,REJECT
 DOMAIN-SUFFIX,trk.futureelectronics.cn,REJECT
 DOMAIN-SUFFIX,trk.gardnerdenver.com.cn,REJECT
+DOMAIN-SUFFIX,trk.ingersollrandproducts.cn,REJECT
 DOMAIN-SUFFIX,trk.irco.com.cn,REJECT
 DOMAIN-SUFFIX,trk.miltonroy.com.cn,REJECT
 DOMAIN-SUFFIX,trk.thomas-pump.cn,REJECT
