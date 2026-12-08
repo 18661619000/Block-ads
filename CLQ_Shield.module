@@ -1,11 +1,11 @@
-#!name=CLQ_Shield (更新日期:20261208)
-#!desc=国内去广告规则: 2979 ｜ 重写: 2490 ｜ 脚本: 454
+#!name=CLQ_Shield (更新日期:20261209)
+#!desc=国内去广告规则: 2981 ｜ 重写: 2490 ｜ 脚本: 454
 
 # 描述：专为中国境内环境优化的 Shadowrocket 纯去广告模块（专项强化：百度、百度地图、淘宝、天猫、支付宝、菜鸟、闲鱼、京东、喜马拉雅、番茄小说、番茄畅听、红果短剧）
 # 仓库地址: https://github.com/18661619000/Block-ads
 # 订阅地址: https://raw.githubusercontent.com/18661619000/Block-ads/main/CLQ_Shield.module
-# 更新时间: 2026-12-08 07:42:04 北京时间
-# 国内去广告规则总数: 2979
+# 更新时间: 2026-12-09 05:50:05 北京时间
+# 国内去广告规则总数: 2981
 # 国内 URL 重写总数: 2490
 # 国内去广告脚本总数: 454
 # MITM 主机名总数: 1144
@@ -1278,6 +1278,7 @@ DOMAIN-SUFFIX,darren01.oss-cn-beijing.aliyuncs.com,REJECT
 DOMAIN-SUFFIX,das.api.youku.com,REJECT
 DOMAIN-SUFFIX,das.mobile.youku.com,REJECT
 DOMAIN-SUFFIX,data-api.fenbi.com,REJECT
+DOMAIN-SUFFIX,data-es.vivo.com,REJECT
 DOMAIN-SUFFIX,data-optout-service.uca.cloud.unity3d.com,REJECT
 DOMAIN-SUFFIX,data.adobe.l-god.cn,REJECT
 DOMAIN-SUFFIX,data.hicloud.com,REJECT
@@ -1678,6 +1679,7 @@ DOMAIN-SUFFIX,info.kollmorgen.cn,REJECT
 DOMAIN-SUFFIX,info.pinyin.sogou.com,REJECT
 DOMAIN-SUFFIX,info.protiviti.com.cn,REJECT
 DOMAIN-SUFFIX,info.revvity.cn,REJECT
+DOMAIN-SUFFIX,info.revvity.com.cn,REJECT
 DOMAIN-SUFFIX,info.sec.miui.com,REJECT
 DOMAIN-SUFFIX,info.thermoscientific.cn,REJECT
 DOMAIN-SUFFIX,infocenter.meizu.com,REJECT
