@@ -1,11 +1,11 @@
-#!name=CLQ_Shield (更新日期:20261215)
-#!desc=国内去广告规则: 2981 ｜ 重写: 2490 ｜ 脚本: 454
+#!name=CLQ_Shield (更新日期:20261216)
+#!desc=国内去广告规则: 2986 ｜ 重写: 2490 ｜ 脚本: 454
 
 # 描述：专为中国境内环境优化的 Shadowrocket 纯去广告模块（专项强化：百度、百度地图、淘宝、天猫、支付宝、菜鸟、闲鱼、京东、喜马拉雅、番茄小说、番茄畅听、红果短剧）
 # 仓库地址: https://github.com/18661619000/Block-ads
 # 订阅地址: https://raw.githubusercontent.com/18661619000/Block-ads/main/CLQ_Shield.module
-# 更新时间: 2026-12-15 15:28:21 北京时间
-# 国内去广告规则总数: 2981
+# 更新时间: 2026-12-16 12:41:33 北京时间
+# 国内去广告规则总数: 2986
 # 国内 URL 重写总数: 2490
 # 国内去广告脚本总数: 454
 # MITM 主机名总数: 1144
@@ -1396,6 +1396,7 @@ DOMAIN-SUFFIX,elq.keysight.com.cn,REJECT
 DOMAIN-SUFFIX,elq.mouser.cn,REJECT
 DOMAIN-SUFFIX,em.baidu.com,REJECT
 DOMAIN-SUFFIX,email-ap.joneslanglasalle.com.cn,REJECT
+DOMAIN-SUFFIX,email-cn.stage-ap.jll.cn,REJECT
 DOMAIN-SUFFIX,emdcadvertise.eastmoney.com,REJECT
 DOMAIN-SUFFIX,emoticon.sns.iqiyi.com,REJECT
 DOMAIN-SUFFIX,ems.youku.com,REJECT
@@ -1769,6 +1770,7 @@ DOMAIN-SUFFIX,k1.wanwenwan.cn,REJECT
 DOMAIN-SUFFIX,k2n0f.cn,REJECT
 DOMAIN-SUFFIX,kacq.cn,REJECT
 DOMAIN-SUFFIX,kadmimage.biz.weibo.com,REJECT
+DOMAIN-SUFFIX,kaikai168.cn,REJECT
 DOMAIN-SUFFIX,kawf.cn,REJECT
 DOMAIN-SUFFIX,kdewa111.familydoctor.com.cn,REJECT
 DOMAIN-SUFFIX,kepler.jd.com,REJECT
@@ -2544,6 +2546,7 @@ DOMAIN-SUFFIX,tnc3-alisc1.bytedance.com,REJECT
 DOMAIN-SUFFIX,tnze.cn,REJECT
 DOMAIN-SUFFIX,tongbaimi.cn,REJECT
 DOMAIN-SUFFIX,tongji-res1.meizu.com,REJECT
+DOMAIN-SUFFIX,tongji.miibt.cn,REJECT
 DOMAIN-SUFFIX,tongji.qd8.cn,REJECT
 DOMAIN-SUFFIX,toolbar.baidu.com,REJECT
 DOMAIN-SUFFIX,top.h.qhimg.com,REJECT
@@ -2647,6 +2650,8 @@ DOMAIN-SUFFIX,ulogjs.ksapisrv.com,REJECT
 DOMAIN-SUFFIX,ulogs1.ksapisrv.com,REJECT
 DOMAIN-SUFFIX,ulogs2.ksapisrv.com,REJECT
 DOMAIN-SUFFIX,umami.huexef.cn,REJECT
+DOMAIN-SUFFIX,umami.kevinliu.cn,REJECT
+DOMAIN-SUFFIX,umami.mybizbuddy.cn,REJECT
 DOMAIN-SUFFIX,umengacs.m.taobao.com,REJECT
 DOMAIN-SUFFIX,umengjmacs.m.taobao.com,REJECT
 DOMAIN-SUFFIX,umid.orion.meizu.com,REJECT
