@@ -13,6 +13,20 @@
 # 2. 保存提交后，GitHub Actions 会自动运行 update_clq.py 并更新 CLQ_Shield.module 与 README.md。
 # ==============================================================================
 
+# ── 穿山甲 / Pangle 广告 SDK ──
+DOMAIN-KEYWORD,pangolin,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao.com,REJECT
+DOMAIN-SUFFIX,pglstatp-toutiao-b.com,REJECT
+
+# ── 广告素材签名域（p3/p6/p9-ad-sign.byteimg.com）──
+DOMAIN-KEYWORD,-ad-sign.byteimg.com,REJECT
+
+# ── 广告跳转 ──
+DOMAIN,zlink.ugsdk.cn,REJECT
+
+# ── 字节广告 API 子域（ads3-normal / ads5-normal.zijieapi.com 等）──
+DOMAIN-REGEX,^ads[0-9]+-normal\.zijieapi\.com$,REJECT
+
 
 # --- 2026-11-11 抓包新增 ---
 DOMAIN-SUFFIX,firebaseinstallations.googleapis.com,REJECT-DICT
