@@ -1,13 +1,13 @@
-#!name=CLQ_Shield (更新日期:20261227)
-#!desc=国内去广告规则: 2994 ｜ 重写: 2490 ｜ 脚本: 416
+#!name=CLQ_Shield (更新日期:20261228)
+#!desc=国内去广告规则: 2995 ｜ 重写: 2490 ｜ 脚本: 440
 
 # 描述：专为中国境内环境优化的 Shadowrocket 纯去广告模块（专项强化：百度、百度地图、淘宝、天猫、支付宝、菜鸟、闲鱼、京东、喜马拉雅、番茄小说、番茄畅听、红果短剧）
 # 仓库地址: https://github.com/18661619000/Block-ads
 # 订阅地址: https://raw.githubusercontent.com/18661619000/Block-ads/main/CLQ_Shield.module
-# 更新时间: 2026-12-27 09:18:08 北京时间
-# 国内去广告规则总数: 2994
+# 更新时间: 2026-12-28 00:51:40 北京时间
+# 国内去广告规则总数: 2995
 # 国内 URL 重写总数: 2490
-# 国内去广告脚本总数: 416
+# 国内去广告脚本总数: 440
 # MITM 主机名总数: 1144
 
 [Rule]
@@ -899,6 +899,7 @@ DOMAIN-SUFFIX,adxmi.com,REJECT
 DOMAIN-SUFFIX,adzp.cn,REJECT
 DOMAIN-SUFFIX,ae.bdstatic.com,REJECT
 DOMAIN-SUFFIX,aegis.qq.com,REJECT
+DOMAIN-SUFFIX,afkfolvy.cn,REJECT
 DOMAIN-SUFFIX,afp.iqiyi.com,REJECT
 DOMAIN-SUFFIX,afp.pplive.com,REJECT
 DOMAIN-SUFFIX,afp.wasu.cn,REJECT
@@ -5939,6 +5940,30 @@ replaceBody = type=http-request, pattern=^http?:\/\/wallpaper.soutushenqi.com\/v
 replaceBody = type=http-response, pattern=^(http|https):\/\/mp\.weixin\.qq\.com\/mp\/getappmsgad, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/replace-body.js, requires-body=true, max-size=-1, timeout=30, argument=advertisement-%3Eddgksf2013
 soutushenqi.vip = type=http-response, pattern=^http?:\/\/wallpaper\.soutushenqi\.com\/api\/v\d\/account, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/soutushenqi.vip_2.js, requires-body=true, max-size=-1, timeout=60
 caixin=type=http-response,pattern=^https?:\/\/gg\.caixin\.com\/s\?z=caixin&op=1&c=3362,requires-body=1,script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/caixinads.js
+jingdong=type=http-response,pattern=^https?:\/\/api\.m\.jd\.com\/client\.action\?functionId=(hotWords|hotSearchTerms),requires-body=1,script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/jd_json.js
+ShunFeng=type=http-response,pattern=https://ccsp-egmas.sf-express.com/cx-app-base/base/app/ad/queryInfoFlow,requires-body=1,script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/shunfeng_json.js
+xmApp = type=http-response, pattern=https://mgesq.api.mgtv.com/dsl/index.+, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/xmApp.js, requires-body=true, max-size=-1, timeout=60
+replaceBody = type=http-response, pattern=https://beta-api.crunchyroll.com/cms, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/replace-body.js, requires-body=true, max-size=-1, timeout=30, argument=offset_ms%22%3A%5Cd%2B-%3Eoffset_ms%22%3A99999999999999
+rrtv_json = type=http-response, pattern=https://api.rr.tv/watch/v4, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/rrtv_json_2.js, requires-body=true, max-size=-1, timeout=60
+replaceBody = type=http-response, pattern=^https?:\/\/www\.pushplus\.plus.*, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/replace-body.js, requires-body=true, max-size=-1, timeout=30, argument=(%3Chead%3E)-%3E%241%3Cstyle%20type%3D%22text%2Fcss%22%3E%20%20div.container.py-3.text-center%20%7Bdisplay%3A%20none!%20important%7D%20%3C%2Fstyle%20%2F%3E
+replaceBody = type=http-response, pattern=^https?:\/\/www\.i3zh\.com, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/replace-body.js, requires-body=true, max-size=-1, timeout=30, argument=cm-pop-up-banners-%3Efmz200
+replaceBody = type=http-response, pattern=^https?:\/\/waimai-guide\.ele\.me\/\w+\/mtop\.venus\.shopresourceservice\.getshopresource, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/replace-body.js, requires-body=true, max-size=-1, timeout=30, argument=posterList-%3Erandom_body
+replaceBody = type=http-response, pattern=^https?:\/\/tft-app\.cdtft\.cn\/gateway-customer\/tftapp\/tft-ams\/api\/appAd, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/replace-body.js, requires-body=true, max-size=-1, timeout=30, argument=officialAdvertResultVo-%3Erandom-response
+replaceBody = type=http-request, pattern=^https?:\/\/testflight\.apple\.com\/v2\/accounts\/.*\/apps\/\d*/builds/\d*/install, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/replace-body.js, requires-body=true, max-size=-1, timeout=30, argument=storefrontId%22%20%3A%20%22.*%22-%3EstorefrontId%22%20%3A%20%22143441-1%2C29%22
+pixivAds = type=http-response, pattern=^https?:\/\/oauth\.secure\.pixiv\.net\/(auth\/token), script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/pixivAds.js, requires-body=true, max-size=-1, timeout=60
+bilibiliManga = type=http-response, pattern=^https?:\/\/manga\.bilibili\.com\/twirp\/user\.v\d\.User\/UCenterConf, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/bilibiliManga.js, requires-body=true, max-size=-1, timeout=60
+pupumarket = type=http-response, pattern=^https?:\/\/j1\.pupuapi\.com\/client\/marketing\/banner\/v\d\?(?:[^#?&]+&)*position, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/pupumarket.js, requires-body=true, max-size=-1, timeout=60
+QuDa = type=http-response, pattern=^https?:\/\/iqushangwang\.8quan\.com\/index\.php\/i\/index\/index, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/QuDa.js, requires-body=true, max-size=-1, timeout=60
+caixinAd = type=http-response, pattern=^https?:\/\/gg\.caixin\.com\/s\?(?:[^#?&]+&)*z=caixin&op=1&c=3362, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/caixinAd.js, requires-body=true, max-size=-1, timeout=60
+miguvideo_ads = type=http-response, pattern=^https?:\/\/display-sc\.miguvideo\.com\/display\/v3\/static\/PERSONAL_CENTER$, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/miguvideo_ads.js, requires-body=true, max-size=-1, timeout=60
+jd_json = type=http-response, pattern=^https?:\/\/api\.m\.jd\.com\/client\.action\?(?:[^#?&]+&)*functionId=(hotWords|hotSearchTerms), script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/jd_json.js, requires-body=true, max-size=-1, timeout=60
+pinganads = type=http-response, pattern=^https?:\/\/api\.jk\.cn\/m\.api, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/pinganads.js, timeout=60
+wnbz = type=http-response, pattern=^https?:\/\/vue3-api\.zhixiny\.cn\/v1\/initui\?(?:[^#?&]+&)*key=index, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/wnbz.js, requires-body=true, max-size=-1, timeout=60
+airchina = type=http-response, pattern=^https?:\/\/m\.airchina\.com\.cn\/airchina\/gateway\/v\d(\.\d)*\/api\/services, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/airchina.js, timeout=60
+goofish = type=http-response, pattern=^https?:\/\/g-acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlemtopsearch\.search\/, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/goofish_2.js, requires-body=true, max-size=-1, timeout=60
+goofish = type=http-response, pattern=^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idlehome\.home\.circle\.list\/1\.0, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/goofish_2.js, requires-body=true, max-size=-1, timeout=60
+goofish = type=http-response, pattern=^https?:\/\/acs\.m\.goofish\.com\/gw\/mtop\.taobao\.idle\.local\.nearby\.itemdetail\.enter\/1\.0, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/goofish_2.js, requires-body=true, max-size=-1, timeout=60
+applet = type=http-response, pattern=^(https?://)?([a-zA-Z0-9]+(-[a-zA-Z0-9]+)*\.)+[a-zA-Z]{2,}(:\d+)?/wp-json/[a-zA-Z0-9_-]+/(mp\/)?v\d/posts, script-path=https://fastly.jsdelivr.net/gh/Unwhimsical/NetPilot@main/modules/local_js/applet.js, requires-body=true, max-size=-1, timeout=60
 
 [MITM]
 enable = true
