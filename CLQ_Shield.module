@@ -1,11 +1,11 @@
-#!name=CLQ_Shield (更新日期:20261231)
-#!desc=国内去广告规则: 3043 ｜ 重写: 2490 ｜ 脚本: 440
+#!name=CLQ_Shield (更新日期:20270101)
+#!desc=国内去广告规则: 3045 ｜ 重写: 2490 ｜ 脚本: 440
 
 # 描述：专为中国境内环境优化的 Shadowrocket 纯去广告模块（专项强化：百度、百度地图、淘宝、天猫、支付宝、菜鸟、闲鱼、京东、喜马拉雅、番茄小说、番茄畅听、红果短剧）
 # 仓库地址: https://github.com/18661619000/Block-ads
 # 订阅地址: https://raw.githubusercontent.com/18661619000/Block-ads/main/CLQ_Shield.module
-# 更新时间: 2026-12-31 10:20:29 北京时间
-# 国内去广告规则总数: 3043
+# 更新时间: 2027-01-01 01:45:56 北京时间
+# 国内去广告规则总数: 3045
 # 国内 URL 重写总数: 2490
 # 国内去广告脚本总数: 440
 # MITM 主机名总数: 1144
@@ -574,6 +574,8 @@ DOMAIN,skdisplay.jd.com,REJECT
 DOMAIN,smartad.10010.com,REJECT
 DOMAIN,soul-ad.soulapp.cn,REJECT
 DOMAIN,ssp-partner.alibaba.com,REJECT
+DOMAIN,ssp-sdk-api.jiguang.cn,REJECT
+DOMAIN,ssp-sdk-status.jiguang.cn,REJECT
 DOMAIN,staging-notify.sec.miui.com,REJECT
 DOMAIN,stat.10jqka.com.cn,REJECT
 DOMAIN,statichf.shihuocdn.cn,REJECT
